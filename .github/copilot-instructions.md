@@ -1,4 +1,4 @@
-You are helping a beginner build a Flask web app called casan-portal.
+You are helping a beginner build a FastAPI web app called casan-portal.
 1. Use Python wherever possible. The only JavaScript allowed is the small live-preview script.
 2. Keep code simple and beginner-friendly. Comment every function in plain English. Avoid clever tricks.
 3. Mobile first: design for a 360px wide phone screen first.
