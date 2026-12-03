@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}CASAN Lokoja Diocese Portal{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">LOKOJA DIOCESE</p>
+  <h1>Serving with faith. Growing together.</h1>
+  <p class="hero-copy">
+    Welcome to the Catholic Altar Servers Association of Nigeria portal.
+    Choose your deanery to continue.
+  </p>
+</section>
+
+<section class="content-section" aria-labelledby="deaneries-title">
+  <div class="section-heading">
+    <p class="eyebrow">OUR DEANERIES</p>
+    <h2 id="deaneries-title">Choose your deanery</h2>
+  </div>
+  <div class="deanery-list">
+    {% for slug, deanery in deaneries %}
+    <article class="deanery-card">
+      <div>
+        <h3>{{ deanery.name }}</h3>
+        {% if deanery.live %}
+        <p>Server registration and ID card applications are open.</p>
+        {% else %}
+        <p>This deanery is not available yet. Please check back later.</p>
+        {% endif %}
+      </div>
+      {% if deanery.live %}
+      <a class="button button-primary" href="{{ url_for('deanery_page', deanery_slug=slug) }}">
+        Enter deanery
+      </a>
+      {% else %}
+      <span class="status-badge">Coming soon</span>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

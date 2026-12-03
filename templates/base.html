@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#a51f32">
+    <title>{% block title %}CASAN Portal{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/site.css') }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="CASAN Portal home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>CASAN <span class="brand-light">Lokoja Diocese</span></span>
+      </a>
+    </header>
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+    <footer class="site-footer">
+      Catholic Altar Servers Association of Nigeria
+    </footer>
+    {% block scripts %}{% endblock %}
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}{{ deanery.name }} — CASAN Portal{% endblock %}
+
+{% block content %}
+<section class="message-panel">
+  <p class="eyebrow">DEANERY PORTAL</p>
+  <h1>{{ deanery.name }}</h1>
+  <p>This deanery is not available yet. Please check back later.</p>
+  <a class="button button-primary" href="/">Back to deaneries</a>
+</section>
+{% endblock %}
